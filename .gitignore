@@ -1,0 +1,15 @@
+# Entorno virtual y dependencias
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Base de datos local forense
+*.db
+*.sqlite3
+
+# Credenciales y llaves (OpSec)
+.env
+*.pem
+.aws/
